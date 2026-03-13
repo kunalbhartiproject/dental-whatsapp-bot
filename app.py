@@ -330,7 +330,6 @@ def whatsapp_reply():
                 f"{date}\n"
                 f"{slot}\n"
                 f"{dentist}\n\n"
-                f"Add to calendar:\n{link}"
 
             )
 
